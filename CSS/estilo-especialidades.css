@@ -1,0 +1,81 @@
+.conteudo-especialidades{
+    max-width: 1024px;
+    margin: 30px auto;
+}
+
+.conteudo-especialidades h1{
+    font-size: 25px;
+}
+
+.conteudo-especialidades .conteudo-links a{
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 30px;
+    border-bottom: 2px solid aqua;
+    color: #000000;
+}
+
+.conteudo-especialidades .conteudo-links a:hover{
+    color: blue;
+}
+
+
+.especialidades-conteudo .especialidades {
+    max-width: 1024px;
+    margin: 30px auto;
+}
+
+.especialidades-conteudo .conteudo-tabela{
+    display: flex;
+    justify-content: center;
+}
+.especialidades-conteudo .conteudo-tabela img{
+    width: 300px;
+    height: 300px;
+}
+
+.especialidades-conteudo .conteudo-tabela table{
+    border-collapse: collapse;
+    border-spacing: 0;
+    text-align: left;
+    width: 724px;
+    height: 300px;
+}
+
+
+.especialidades-conteudo .conteudo-tabela table th{
+    color: #fff;
+    background-color: aqua;
+    padding: 16px;
+}
+
+.especialidades-conteudo .conteudo-tabela table tr td{
+    padding-left: 10px;
+}
+
+.especialidades-conteudo .conteudo-tabela table tr:nth-child(odd){
+    background-color: rgb(210, 198, 198);
+}
+
+.especialidades-conteudo .conteudo-tabela table tr:nth-child(even){
+    background-color: #f0eeee;
+}
+
+@media (max-width: 425px){
+
+    .conteudo-especialidades .conteudo-links a{
+        margin: 10px;
+        line-height: 30px;
+    }
+
+    .especialidades-conteudo .conteudo-tabela table{
+        width: 100vw;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .especialidades-conteudo .conteudo-tabela img{
+        display: none;
+    }
+}
